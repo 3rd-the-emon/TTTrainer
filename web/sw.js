@@ -1,4 +1,4 @@
-const build="76c871c17236d85e975b860d17b4d201b41da79b6036ad50d1c4dfb2dd60a6e4", files=["192.png","512.png","app.webmanifest","assets/index-CNZ0VN6O.js","assets/index-DfCj4498.css","index.html","licenses.txt"];
+const build="ec81558df50cf915da620985be7a505a571ea0c5f07843c70dc582463128fa53", files=["192.png","512.png","app.webmanifest","assets/index-0c1106ed4a43.js","assets/index-DfCj4498.css","index.html","licenses.txt"];
 const base = self.registration.scope,
   prefix = "tttrainer-web:" + base + ":",
   key = prefix + build;
